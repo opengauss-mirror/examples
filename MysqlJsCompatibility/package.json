@@ -1,0 +1,24 @@
+{
+  "name": "opengauss-mysqljs-compatibility",
+  "version": "1.0.0",
+  "description": "mysqljs/mysql compatibility tests for openGauss Dolphin MySQL protocol",
+  "scripts": {
+    "test": "node --test --test-reporter=spec test/compatibility.test.js",
+    "test:case": "node scripts/run_selected_tests.js",
+    "test:inventory": "node scripts/check_test_inventory.js",
+    "test:collect": "node scripts/collect_tests.js",
+    "test:safety": "node --test test/safety.test.js",
+    "baseline": "node scripts/connect_mysqljs.js",
+    "crud": "node scripts/crud_mysqljs.js",
+    "diagnose:ok-packets": "node scripts/diagnose_ok_packets.js",
+    "docs:cases": "node scripts/generate_test_case_document.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "mysql": "2.18.1"
+  }
+}
